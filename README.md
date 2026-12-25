@@ -16,4 +16,4 @@ Published from the `main` branch (Settings > Pages > Deploy from a branch > `mai
 
 ## Projects
 - [OLED Backgrounds](https://mkyle1.github.io/oled-backgrounds/): live wallpapers on true black ([repo](https://github.com/mkyle1/oled-backgrounds))
-- [Spotify History](https://mkyle1.github.io/spotify-history/): explore your Spotify listening history ([repo](https://github.com/mkyle1/spotify-history))
+- [Long Play](https://mkyle1.github.io/spotify-history/): explore your Spotify listening history ([repo](https://github.com/mkyle1/spotify-history))
